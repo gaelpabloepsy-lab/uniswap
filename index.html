@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UniSwap – Buy less. Save more. Share smarter.</title>
+<meta name="description" content="UniSwap is a student-only marketplace to buy, sell and swap second-hand textbooks and dorm essentials.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5F7FA;--ink:#172033;--muted:#52607A;--line:#D6DCE6;--teal:#0E7C7B;--teal-d:#0A5F5E;--sun:#F2B134;--violet:#5B4BDB;--green:#3E8E5A;--navy:#1F3A5F}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 'Atkinson Hyperlegible',system-ui,-apple-system,'Segoe UI',sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;line-height:1.05;margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+a{color:var(--teal-d)}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:end;padding:72px 24px 56px}
+h1{font-weight:800;font-size:clamp(3.4rem,10vw,7rem);letter-spacing:-.035em}
+.lead{font-size:1.25rem;max-width:34ch;margin:24px 0 32px;color:var(--muted)}
+.btn{display:inline-block;padding:14px 24px;border-radius:8px;background:var(--teal);color:#fff;font-weight:700;text-decoration:none;margin:0 12px 12px 0}
+.btn:hover{background:var(--teal-d)}
+.btn.ghost{background:none;color:var(--ink);border:2px solid var(--ink);padding:12px 22px}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.shelf{display:flex;align-items:flex-end;gap:6px;height:340px;border-bottom:8px solid var(--ink);padding:0 8px}
+.spine{max-height:100%;width:52px;border-radius:4px 4px 2px 2px;color:#fff;writing-mode:vertical-rl;line-height:52px;font-weight:700;font-size:.85rem;padding:14px 0;white-space:nowrap;overflow:hidden}
+.lean{transform:rotate(9deg);transform-origin:bottom left;margin-left:14px}
+.section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-weight:700;font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.02em;margin-bottom:24px}
+.video{aspect-ratio:16/9;max-width:860px;background:var(--navy);border-radius:12px;display:grid;place-items:center;color:#fff;text-align:center;padding:24px;overflow:hidden}
+.video iframe{width:100%;height:100%;border:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.two p,.section p{margin:0 0 16px;max-width:60ch}
+h3{font-weight:700;font-size:1.3rem;margin-bottom:8px}
+.steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.steps li{counter-increment:s;border-top:4px solid var(--ink);padding-top:16px}
+.steps li::before{content:counter(s);font:800 2.4rem 'Bricolage Grotesque',sans-serif;display:block;color:var(--teal-d);margin-bottom:4px}
+.why{margin:0}
+.why div{border-left:4px solid var(--teal);padding:4px 0 4px 20px;margin-bottom:24px;max-width:60ch}
+.why dt{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:1.25rem}
+.why dd{margin:0;color:var(--muted)}
+.note{color:var(--muted);font-size:.95rem}
+footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:.95rem}
+@media (max-width:760px){.hero,.two,.steps{grid-template-columns:1fr}.hero{padding-top:40px}.shelf{height:260px;gap:4px}.spine{width:34px;line-height:34px;font-size:.75rem}.lean{margin-left:8px}}
+</style>
+</head>
+<body>
+<header class="wrap hero">
+  <div>
+    <h1>Pass it on.</h1>
+    <p class="lead">UniSwap is the student-only marketplace for second-hand textbooks and dorm essentials. Buy less, save more, share smarter.</p>
+    <!-- TODO: replace YOUR-LINK with your Calendly link -->
+    <a class="btn" href="https://calendly.com/YOUR-LINK">Book a 15-minute call</a>
+    <a class="btn ghost" href="#video">Watch the pitch</a>
+  </div>
+  <div class="shelf" aria-hidden="true">
+    <div class="spine" style="height:260px;background:var(--teal)">Statistics</div>
+    <div class="spine" style="height:300px;background:var(--navy)">Accounting</div>
+    <div class="spine" style="height:230px;background:var(--sun);color:var(--ink)">Marketing</div>
+    <div class="spine" style="height:320px;background:var(--violet)">International Business</div>
+    <div class="spine" style="height:270px;background:var(--green)">Business Law</div>
+    <div class="spine" style="height:210px;background:var(--teal)">Economics</div>
+    <div class="spine lean" style="height:290px;background:var(--sun);color:var(--ink)">Your module</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="section" id="video">
+    <h2>UniSwap in 45 seconds</h2>
+    <div class="video">
+      <!-- TODO: after uploading the video to YouTube, delete the <p> below and use:
+      <iframe src="https://www.youtube-nocookie.com/embed/YOUR_VIDEO_ID" title="UniSwap pitch video" allowfullscreen loading="lazy"></iframe> -->
+      <p>The pitch video will appear here.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="two">
+      <div>
+        <h2>The problem</h2>
+        <p>Textbooks, calculators and dorm basics add up fast, and many of them are needed for just one semester. At the same time, students who finish a module are left with items they no longer use.</p>
+        <p>The two groups often find each other only by chance. General marketplaces are not built around a university, and group chats get buried.</p>
+      </div>
+      <div>
+        <h2>The idea</h2>
+        <p>UniSwap is one place where students buy, sell and swap second-hand study essentials within their own university.</p>
+        <p>We start with textbooks and dorm basics at HTW Saar, and we test the idea with students before building anything.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><h3>List what you don’t need</h3><p>Add your old textbook or desk lamp in a minute.</p></li>
+      <li><h3>Find what you do need</h3><p>Search by module and semester to see what others used.</p></li>
+      <li><h3>Meet on campus</h3><p>Swap or pay in person, between lectures.</p></li>
+    </ol>
+  </section>
+
+  <section class="section">
+    <h2>Why a student-only marketplace</h2>
+    <dl class="why">
+      <div><dt>Verified students</dt><dd>Everyone you deal with studies at your university.</dd></div>
+      <div><dt>Pick-up on campus</dt><dd>No shipping, no packaging, no waiting for parcels.</dd></div>
+      <div><dt>Sorted by module</dt><dd>Look up your course and find the books that fit it.</dd></div>
+    </dl>
+    <p class="note">These are the features we are testing in interviews with students.</p>
+  </section>
+
+  <section class="section">
+    <h2>Help us shape UniSwap</h2>
+    <p>Tell us what you would buy or sell first. Book a short call with the team, Nil Ackam and Gael Lubala.</p>
+    <a class="btn" href="https://calendly.com/YOUR-LINK">Book a 15-minute call</a>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>UniSwap is a concept developed by students of HTW Saar in the course Projektmanagement. It is not a real company.</p>
+  <p>Contact: <!-- TODO: add your e-mail address --> your-email@example.com</p>
+</footer>
+</body>
+</html>
